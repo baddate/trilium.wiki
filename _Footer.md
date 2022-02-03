@@ -1,1 +1,1 @@
-返回 [[概览]]
+返回 [概览](https://github.com/baddate/trilium/wiki)
