@@ -1,17 +1,28 @@
+
+### 2022-0804 notes
+**最近使用mdbook生成了一个文档网站，相比较Github wiki，界面更加友好，方便阅读    
+移步：[https://trilium.netlify.app](https://trilium.netlify.app)**
+
+_p.s. 以后更新都在[新仓库](https://trilium.netlify.app)， 这里暂时不更新了_
+
 __题外话__
 
-> 最近更新日期：2022-02-03
+> 最近更新日期：2022-08-04     
 > 如果发现错误，请[联系我](mailto:alexdhan@anche.no)改正
+
 
 __这是[Trilium](https://github.com/zadam/trilium)的中文Wiki.__
 
 我非常喜欢这个软件, 所以就自己动手翻译了一下作者写的文档:)
 
 
+
 最后, 再次感谢[@zadam](https://github.com/zadam)开发这个项目!!!
 
 下面是翻译正文:
 =========================
+
+--------
 
 **概述**
 ------
