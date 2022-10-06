@@ -3,7 +3,7 @@
 **最近使用mdbook生成了一个文档网站，相比较Github wiki，界面更加友好，方便阅读    
 移步：[https://trilium.netlify.app](https://trilium.netlify.app)**
 
-_p.s. 以后更新都在[新仓库](https://trilium.netlify.app)， 这里暂时不更新了_
+_p.s. [新仓库地址](https://github.com/baddate/trilium-wiki)
 
 __题外话__
 
