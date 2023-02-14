@@ -1,9 +1,9 @@
 
 ### 2022-0804 notes
 **最近使用mdbook生成了一个文档网站，相比较Github wiki，界面更加友好，方便阅读    
-移步：[https://trilium.netlify.app](https://trilium.netlify.app)**
+移步：[https://trilium.hyl.im](https://trilium.hyl.im)**
 
-_p.s. [新仓库地址](https://github.com/baddate/trilium-wiki)
+_p.s._ [新仓库地址](https://github.com/baddate/trilium-wiki)
 
 __题外话__
 
