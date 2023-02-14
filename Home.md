@@ -8,7 +8,7 @@ _p.s._ [新仓库地址](https://github.com/baddate/trilium-wiki)
 __题外话__
 
 > 最近更新日期：2022-08-04     
-> 如果发现错误，请[联系我](mailto:alexdhan@anche.no)改正
+> 如果发现错误，请[联系我](mailto:me@oii.lol)改正
 
 
 __这是[Trilium](https://github.com/zadam/trilium)的中文Wiki.__
