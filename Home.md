@@ -1,14 +1,14 @@
 
 ### 2022-0804 notes
 **最近使用mdbook生成了一个文档网站，相比较Github wiki，界面更加友好，方便阅读    
-移步：[https://trilium.hyl.im](https://trilium.hyl.im)**
+移步：[https://trilium.hyl.im](https://trilium.smj.im)**
 
 _p.s._ [新仓库地址](https://github.com/baddate/trilium-wiki)
 
 __题外话__
 
 > 最近更新日期：2022-08-04     
-> 如果发现错误，请[联系我](mailto:me@oii.lol)改正
+> 如果发现错误，请[联系我](https://oii.im/email)改正
 
 
 __这是[Trilium](https://github.com/zadam/trilium)的中文Wiki.__
